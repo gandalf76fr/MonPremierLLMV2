@@ -1,0 +1,20 @@
+# Environnement Python
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Données locales backend
+backend/app/data/**
+
+# On peut garder un placeholder si on veut conserver le dossier
+!backend/app/data/.gitkeep
+
+# IDE / builds
+node_modules/
+dist/
+build/
+.gradle/
+.idea/
+.metadata/

@@ -1,0 +1,11 @@
+fastapi[standard]
+openvino-genai
+pydantic-settings
+chromadb
+langchain
+langchain-community
+pypdf
+python-docx
+beautifulsoup4
+lxml
+python-multipart
